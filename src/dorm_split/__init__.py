@@ -1,2 +1,5 @@
-def main() -> None:
-    print("Hello from dorm-split!")
+"""Split shared dormitory expenses between roommates."""
+
+from dorm_split.cli import main
+
+__all__ = ["main"]

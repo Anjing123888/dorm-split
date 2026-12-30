@@ -1,7 +1,7 @@
 [project]
 name = "dorm-split"
 version = "0.1.0"
-description = "Add your description here"
+description = "Split shared dormitory expenses between roommates"
 readme = "README.md"
 authors = [
     { name = "Anjing123888", email = "khatanzorigenkhjin@gmail.com" }
